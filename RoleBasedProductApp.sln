@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoleBasedProductApp", "RoleBasedProductApp\RoleBasedProductApp.csproj", "{C4ED55DE-90F9-029E-21AC-212A10E09F40}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C4ED55DE-90F9-029E-21AC-212A10E09F40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4ED55DE-90F9-029E-21AC-212A10E09F40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4ED55DE-90F9-029E-21AC-212A10E09F40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4ED55DE-90F9-029E-21AC-212A10E09F40}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74B73CDC-7C60-4851-AA9D-3335C89E9148}
+	EndGlobalSection
+EndGlobal

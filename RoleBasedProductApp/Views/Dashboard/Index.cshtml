@@ -1,0 +1,13 @@
+@model RoleBasedProductApp.Models.DashboardViewModel
+@{
+    ViewBag.Title = "User Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h2>User Dashboard</h2>
+<div class="card" style="max-width: 500px; margin: 0 auto;">
+    <div class="card-body">
+        <h5 class="card-title">Welcome, @Model.UserName!</h5>
+        <p class="card-text"><strong>Email:</strong> @Model.Email</p>
+        <p class="card-text"><strong>Roles:</strong> @string.Join(", ", Model.Roles)</p>
+    </div>
+</div>
